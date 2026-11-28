@@ -7,6 +7,7 @@ type ProjectDetail = {
   name: string;
   logo: string;
   status: "LIVE" | "IN DEV";
+  industry: string[];
   problem: string;
   solution: string;
   build: string;
@@ -84,7 +85,21 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         {/* Solution */}
         <h3 className="font-mono text-xs text-blue uppercase tracking-wider mb-2">Solution</h3>
         <p className="text-sm text-bone mb-6">{project.solution}</p>
+        {/* Project Highlights */}
+<h3 className="font-mono text-xs text-blue uppercase tracking-wider mb-3">
+  Project Highlights
+</h3>
 
+<div className="grid grid-cols-2 gap-3 mb-8">
+  {project.industry.map((item) => (
+    <div
+      key={item}
+      className="border border-panel-line p-3 text-sm text-bone hover:border-blue transition-colors"
+    >
+      {item}
+    </div>
+  ))}
+</div>
         {/* Build */}
         <h3 className="font-mono text-xs text-blue uppercase tracking-wider mb-2">Build</h3>
         <p className="text-sm text-bone mb-6">{project.build}</p>
