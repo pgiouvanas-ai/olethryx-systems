@@ -8,6 +8,7 @@ type ProjectDetail = {
   logo: string;
   status: "LIVE" | "IN DEV";
   industry: string[];
+  stack: string[];
   problem: string;
   solution: string;
   build: string;
@@ -98,6 +99,21 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
     >
       {item}
     </div>
+  ))}
+</div>
+        {/* Technology Stack */}
+<h3 className="font-mono text-xs text-blue uppercase tracking-wider mb-3">
+  Technology Stack
+</h3>
+
+<div className="flex flex-wrap gap-2 mb-8">
+  {project.stack.map((tech) => (
+    <span
+      key={tech}
+      className="border border-panel-line px-3 py-2 text-xs font-mono text-bone hover:border-blue transition-colors"
+    >
+      {tech}
+    </span>
   ))}
 </div>
         {/* Build */}
