@@ -1,11 +1,16 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 // Modal render
 type ProjectDetail = {
   name: string;
   logo: string;
+  media?: {
+  type: "image" | "video";
+  src: string;
+  caption: string;
+}[];
   status: "LIVE" | "IN DEV";
   industry: string[];
   stack: string[];
@@ -24,6 +29,7 @@ type ProjectModalProps = {
 };
 
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
+  const [activeMedia, setActiveMedia] = useState(0);
   // Closes the modal with escape key and prevents page from scrolling.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -79,6 +85,82 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
     {project.status}
   </span>
 </div>
+        {/* Multimedia Gallery */}
+{project.media && project.media.length > 0 && (
+  <div className="mb-8">
+    <h3 className="font-mono text-xs text-blue uppercase tracking-wider mb-3">
+      Project Showcase
+    </h3>
+
+    {/* Main media */}
+    <div className="relative border border-panel-line bg-ink overflow-hidden">
+      {project.media[activeMedia].type === "image" ? (
+        <img
+          src={project.media[activeMedia].src}
+          alt={project.media[activeMedia].caption}
+          className="w-full aspect-video object-cover"
+        />
+      ) : (
+        <video
+          key={project.media[activeMedia].src}
+          src={project.media[activeMedia].src}
+          controls
+          className="w-full aspect-video"
+        />
+      )}
+    </div>
+
+    {/* Caption and navigation */}
+    <div className="flex items-center justify-between gap-3 mt-3">
+      <p className="text-sm text-bone">
+        {project.media[activeMedia].caption}
+      </p>
+
+      <div className="flex gap-2 shrink-0">
+        <button
+          onClick={() =>
+            setActiveMedia((current) =>
+              (current - 1 + project.media!.length) % project.media!.length
+            )
+          }
+          className="border border-panel-line px-3 py-2 text-bone hover:border-blue"
+          aria-label="Previous media"
+        >
+          ←
+        </button>
+
+        <button
+          onClick={() =>
+            setActiveMedia((current) =>
+              (current + 1) % project.media!.length
+            )
+          }
+          className="border border-panel-line px-3 py-2 text-bone hover:border-blue"
+          aria-label="Next media"
+        >
+          →
+        </button>
+      </div>
+    </div>
+
+    {/* Media thumbnails */}
+    <div className="flex gap-2 mt-3 overflow-x-auto">
+      {project.media.map((item, index) => (
+        <button
+          key={item.src}
+          onClick={() => setActiveMedia(index)}
+          className={`shrink-0 border p-1 text-xs font-mono ${
+            activeMedia === index
+              ? "border-blue text-blue"
+              : "border-panel-line text-bone"
+          }`}
+        >
+          {item.type === "image" ? "IMAGE" : "VIDEO"} {index + 1}
+        </button>
+      ))}
+    </div>
+  </div>
+)}
         {/* Problem */}
         <h3 className="font-mono text-xs text-blue uppercase tracking-wider mb-2">Problem</h3>
         <p className="text-sm text-bone mb-6">{project.problem}</p>
