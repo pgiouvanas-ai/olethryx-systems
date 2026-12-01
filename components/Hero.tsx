@@ -21,7 +21,7 @@ export default function Hero() {
                     </span>
                 </h1>
                 <p className="font-body text-lg sm:text-1xl text-bone">
-                    The best way to create intelligent software systems.
+                    Rewriting the Logic of Tomorrow.
                 </p>
             </div>
 
