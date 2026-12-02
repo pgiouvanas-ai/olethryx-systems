@@ -12,16 +12,22 @@ export default function About() {
           <div>
             <h2 className="font-display text-2xl text-bone mb-6">What we are</h2>
             <p className="font-body text-base text-bone leading-relaxed max-w-2xl">
-              Olethryx AI Systems is the software engineering portfolio of Panagiotis Giouvanas (Panos), a Software & AI Engineer and Full-Stack Developer sbased in Dublin.
+              Olethryx AI Systems is the software engineering portfolio and independent development space of Panagiotis Giouvanas (Panos), a Software & AI Engineer and Full-Stack Developer based in Dublin, Ireland.
               <br />
               <br />
-              I design, build, and deploy full-stack applications and AI-powered products, combining software engineering with product thinking to solve real-world problems.
+              I design, build and deploy full-stack applications, combining modern software engineering, artificial intelligence and product thinking to solve real-world problems. My work covers frontend and backend development, API design, database architecture, AI integration and application deployment, with an emphasis on well-structured, maintainable software.
               <br />
               <br />
-              I’m currently building an AI-powered Agritech startup and have delivered a live website for a Dublin tour business. My work covers the full product lifecycle, from understanding requirements and planning features to designing, developing and deploying software.
+              I'm currently developing Gaia AI Systems, an AI-powered Agritech SaaS platform exploring how agricultural data, computational algorithms and intelligent decision support can contribute to more sustainable farming practices. I've also designed, developed and deployed Retro Routes Dublin, a full-stack tourism web application featuring AI-powered customer support and interactive functionality. Olethryx itself is an ongoing development project, featuring an integrated AI assistant alongside my portfolio and engineering work.
               <br />
               <br />
-              Whether you&apos;re looking to build a new product, improve an existing system, or collaborate on something ambitious, I&apos;m always open to a conversation. I&apos;d love to hear from individuals and businesses with a project in mind, as well as developers, designers and other AI and software focused professionals interested in working together.
+              My interests extend beyond implementation. I enjoy working through the entire process of building a product, from understanding a problem and defining requirements to making technical decisions, designing systems, developing features and deploying applications. I'm particularly interested in AI engineering, intelligent applications, data-driven systems and the practices that make software reliable and effective.
+              <br />
+              <br />
+              I'm also interested in the wider impact of technology: how we approach innovation, the decisions behind the systems we build and their consequences for people and the environment. Sustainability, ethical development and the responsible use of AI are important considerations in how I think about technology and its future.
+              <br />
+              <br />
+              Whether it's developing a new product, improving an existing application or exploring an idea involving AI and software, I'm open to meaningful collaborations. I'd be glad to connect with individuals and businesses with projects in mind, as well as developers, designers and other professionals interested in building and exploring what's next.
             </p>
             <button 
             onClick={() => setShowContact(true)}
