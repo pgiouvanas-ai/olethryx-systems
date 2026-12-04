@@ -12,7 +12,7 @@ export default function About() {
           <div>
             <h2 className="font-display text-2xl text-bone mb-6">What we are</h2>
             <p className="font-body text-base text-bone leading-relaxed max-w-2xl">
-              Olethryx AI Systems is the software engineering portfolio and independent development space of Panagiotis Giouvanas (Panos), a Software & AI Engineer and Full-Stack Developer based in Dublin, Ireland.
+              Hi, I'm Panagiotis Giouvanas (Panos), a Software & AI Engineer and Full-Stack Developer based in Dublin, Ireland. This is my portfolio, where I showcase my work in software engineering, full-stack development and artificial intelligence, along with the projects I'm building and the technologies I'm exploring.
               <br />
               <br />
               I design, build and deploy full-stack applications, combining modern software engineering, artificial intelligence and product thinking to solve real-world problems. My work covers frontend and backend development, API design, database architecture, AI integration and application deployment, with an emphasis on well-structured, maintainable software.
