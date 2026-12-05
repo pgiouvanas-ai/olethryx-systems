@@ -9,7 +9,7 @@ const services: Service[] = [
   {
     name: "Software engineering & development",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "PostgreSQL", "Supabase", "CI/CD"],
-    description: "Building websites, applications and software systems around the needs of each business. From planning how something should work to designing the interface, developing the frontend and backend, setting up databases and connecting external services, I work across the different parts of a product to bring it to life. The goal is to build software that works well, is easy to maintain and can grow as the business develops.",
+    description: "I build websites, applications and software systems tailored to the needs of each business. My work spans the full development process, from understanding requirements and planning functionality to designing interfaces, developing frontend and backend applications, building database architectures and integrating external services. I focus on writing clean, maintainable code and developing reliable software that solves practical problems, delivers a good user experience and provides a solid foundation for future growth.",
   },
   {
     name: "AI engineering & development",
