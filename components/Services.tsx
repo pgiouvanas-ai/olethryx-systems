@@ -14,7 +14,7 @@ const services: Service[] = [
   {
     name: "AI engineering & development",
     stack: ["Python", "FastAPI", "LLMs", "RAG", "AI Agents"],
-    description: "Building software that uses AI to make everyday tasks easier and solve specific problems. This can include connecting language models to applications, working with business data, creating AI assistants and automating workflows. The focus is on finding practical uses for AI and making sure everything works as part of a complete software product.",
+    description: "Developing software that uses artificial intelligence to solve practical problems, simplify everyday tasks and improve how applications work. This includes integrating large language models into applications, connecting AI to business data, building intelligent assistants and automating workflows. The goal is to make AI genuinely useful by integrating it into complete software products that are practical, reliable and easy to use.",
   },
   
   {
