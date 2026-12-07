@@ -20,7 +20,7 @@ const services: Service[] = [
   {
     name: "Product development",
     stack: ["UI/UX", "Agile/Scrum", "Prototyping", "Product Strategy", "Product Roadmaping"],
-    description: "Helping turn an idea into something that can actually be built. This starts with understanding the problem, the people who will use the product and what they need. From there, I help define the features, work out priorities and plan how the product should take shape, keeping business goals and technical possibilities in mind.",
+    description: "Turning business needs and ideas into clearly defined software products. I work through the problem a product needs to solve, the people it is being built for and the functionality that will make it useful. This involves gathering requirements, defining product features, writing user stories, setting priorities and translating business needs into technical specifications. I also consider feasibility, dependencies and development effort to establish a clear direction for the product and guide its development from the initial concept through to delivery.",
   },
   
   
